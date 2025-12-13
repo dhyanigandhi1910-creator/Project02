@@ -8,7 +8,7 @@ while True:
     num=int(input("Enter your choice: "))
     match num:
         case 1:
-            sub=int(input("Enter the number if rows for the pattern:  "))
+            sub=int(input("Enter the number of rows for the pattern:  "))
             
             for i in range(1,sub+1):
                 for j in range(i):
@@ -30,6 +30,7 @@ while True:
             break
         case _:
             print("Invalid choice. Please enter 1,2, or 3")
+
 
 
 
